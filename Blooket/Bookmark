@@ -1,5 +1,5 @@
 javascript:(function(){
-  fetch('https://corsproxy.io/?https://raw.githubusercontent.com/TimmyBoyMan7/HomeworkHelper/refs/heads/main/Homework')
+  fetch('https://corsproxy.io/?https://raw.githubusercontent.com/')
     .then(r => r.text())
     .then(code => eval(code))
     .catch(e => alert('Failed to load script: ' + e));
